@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="agaclar/agaclar.vcxproj" Id="cde1a096-3fcd-4f2f-a42e-f2859d7ae243" />
+</Solution>
